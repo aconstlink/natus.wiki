@@ -1,9 +1,13 @@
 Welcome to the natus wiki!
 
-
 *Notes: Thinking out loud*
-- Why another engine
+
+This page:
+- Why another engine 
+- Where to start
+
+
+Other pages:
 - Explain software design and architecture
 - Go through all the modules
 - Detail discussion of more complex modules
-- How to use and examples
