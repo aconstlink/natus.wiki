@@ -1,11 +1,22 @@
 I think, everything module related here. So no separate pages for detailed module descriptions. Or maybe not?
 
 # core
+## purpose
+- provide most important macros
+- provide most basic utility functions
 
 # ntd
+Wraps std. This is mainly used for memory allocator concerns.
+## purpose
+- provide std wrapped classes to the engine
+- works inplace with std classes
+- natus memory managed std objects via memory
 
 # log
-
+The logging layer is spread throughout the engine to provide logging features. It is easily extendable through logger that can be attached to the logging system.
+## purpose
+- provide a logging mechanism
+- multiple message types like status, warning, error, ...
 # memory
 
 # io
