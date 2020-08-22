@@ -1,4 +1,8 @@
-I think, it will go here [https://aconstlink.github.io/natus/](https://aconstlink.github.io/natus/)
+[![Github.io](https://github.com/aconstlink/natus/blob/gh-pages/natus%40-Github.io-blue.svg)](https://aconstlink.github.io/natus/)
+
+I will move to github.io.
+
+
 
 Welcome to the natus wiki!
 
