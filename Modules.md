@@ -9,6 +9,11 @@ I think, everything module related here. So no separate pages for detailed modul
 # memory
 
 # io
+This layer is important for data exchange with the file system. It also can handle data encryption with its database class for easy data distribution via the database.
+
+## purpose
+- provide loading/storing data to the filesystem
+- provide database features with en/decryption
 
 # format
 I though a lot of this layer recently. Here many objects/classes come together.
