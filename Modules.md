@@ -14,6 +14,7 @@ This layer is important for data exchange with the file system. It also can hand
 ## purpose
 - provide loading/storing data to the filesystem
 - provide database features with en/decryption
+- provide file change monitoring via the database
 
 # format
 I though a lot of this layer recently. Here many objects/classes come together.
