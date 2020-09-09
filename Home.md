@@ -9,7 +9,6 @@ Welcome to the natus wiki!
 *Notes: Thinking out loud*
 
 This page:
-- Why another engine 
 - Where to start
 
 
