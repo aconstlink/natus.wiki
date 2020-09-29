@@ -1,8 +1,4 @@
 
-I will move to github.io.
-
-
-
 Welcome to the natus wiki!
 
 *Notes: Thinking out loud*
