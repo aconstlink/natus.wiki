@@ -2,8 +2,6 @@ _This will still take a while... I do a lot of coding and unfortunately, I do no
 
 Welcome to the natus wiki!
 
-*Notes: Thinking out loud*
-
 This page:
 - Where to start
 
