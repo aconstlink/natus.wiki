@@ -2,7 +2,7 @@ _This will still take a while... I do a lot of coding and many things will chang
 
 Welcome to the natus wiki!
 
-natus is a real-time interactive audio/visual programming framework. It invention is driven by developing games myself and do some audio/visual work. natus targets the operating systems Windows, Linux and the platform development for XBox and Playstation as well as Raspberry Pi.
+natus is a real-time interactive audio/visual programming framework. Its invention is driven by developing games myself and do some audio/visual work. natus targets the operating systems Windows, Linux and the platform development for XBox and Playstation as well as Raspberry Pi. Mac is currently not planned.
 
 This page:
 - Where to start
