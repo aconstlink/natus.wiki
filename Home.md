@@ -1,4 +1,4 @@
-_This will still take a while... I do a lot of coding and many things will change along the way, so refactoring will happen a lot._
+_This will still take a while... I do a lot of coding, many things will change along the way and refactoring will happen a lot. So writing much documentation would be inefficient because things might change._
 
 Welcome to the natus wiki!
 
