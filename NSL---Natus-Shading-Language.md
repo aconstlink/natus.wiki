@@ -1,1 +1,1 @@
-If multiple platforms and graphics APIs are involved, some instance need to build bridges between those components. The natus shading language will do exactly that. It transforms nsl code to code understandable by the target API.
+If multiple platforms and graphics APIs are involved, some instance need to build bridges between those components. The natus shading language will do exactly that. It transforms nsl code to shader code understandable by the target API.
