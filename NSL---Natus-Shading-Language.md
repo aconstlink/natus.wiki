@@ -11,9 +11,6 @@ Shaders control how a graphics pipeline stage behaves. nsl shaders reduce the am
 ```glsl
 config myconfig
 {
-    render_states
-    {}
-
     vertex_shader
     {
         mat4 proj : projection ;
@@ -85,3 +82,41 @@ In nsl, this is done using the `in`/`out` qualifiers. A variable is determined t
 A **binding** controls more of the behavior of a variable. The are general bindings like projection for the projection matrix, view for the view matrix. Inputs and outputs also have special bindings. `position`, `texcoord[n]`, `color[n]`. Rendering to multiple outputs (MRT) outputs are marked with the `color[n]` bindings.
 
 # Libraries
+
+A library defines reusable shader code fragments that, if loaded in the runtime, can be accessed anywhere in any shader using the `nsl` prefix. For example, the following functions are access like this
+`nsl.math.pulse( 0.4, 0.6, x ) ; // where x is the input, see shader example above`
+
+The library looks like the following where the functions are defined API specific.
+```
+library math
+{
+    shader glsl
+    {
+        float pulse( float a, float b, float x ) 
+        {
+            return step( a, x ) - step( b, x ) ;
+        }
+    }
+
+    shader hlsl
+    {
+        float pulse( float a, float b, float x )
+        {
+            return step( a, x ) - step( b, x ) ;
+        }
+    }
+}
+```
+If the function name and signature of the API specific functions are identical, shaders can be written more dense like this.
+```
+library math
+{
+    shader glsl hlsl
+    {
+        float pulse( float a, float b, float x ) 
+        {
+            return step( a, x ) - step( b, x ) ;
+        }
+    }
+}
+```
