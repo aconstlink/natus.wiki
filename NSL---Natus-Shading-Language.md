@@ -88,7 +88,7 @@ A library defines reusable shader code fragments that, if loaded in the runtime,
 `nsl.math.pulse( 0.4, 0.6, x ) ; // where x is the input, see shader example above`
 
 The library looks like the following where the functions are defined API specific.
-```
+```glsl
 library math
 {
     shader glsl
@@ -108,8 +108,9 @@ library math
     }
 }
 ```
+
 If the function name and signature of the API specific functions are identical, shaders can be written more dense like this.
-```
+```glsl
 library math
 {
     shader glsl hlsl
