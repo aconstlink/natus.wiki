@@ -80,7 +80,7 @@ A shaders allows to define a variables origin via a **flow qualifier**. A variab
 
 Thinking from a pipeline perspective, think of data flowing through each of the pipeline stages, i.e. vertex shader, geometry shader, pixel shader. Each stage can have inputs and outputs. Inputs define data coming from the previous stage. Outputs define data going out of a stage and defining the input into the next stage. 
 
-In nsl, this is done using the `in`/`out` qualifiers. A variable is determined to be an attribute into the shader using the `in `flow qualifier. And it is determined as a output variable using the `out `flow qualifier. 
+In nsl, this is done using the `in`/`out` qualifiers. A variable is determined to be an attribute into the shader using the `in` flow qualifier. And it is determined as a output variable using the `out` flow qualifier. 
 
 A **binding** controls more of the behavior of a variable. The are general bindings like projection for the projection matrix, view for the view matrix. Inputs and outputs also have special bindings. `position`, `texcoord[n]`, `color[n]`. Rendering to multiple outputs (MRT) outputs are marked with the `color[n]` bindings.
 
