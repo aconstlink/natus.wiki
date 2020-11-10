@@ -83,14 +83,14 @@ A **binding** controls more of the behavior of a variable. The are general bindi
 
 # Libraries
 
-A library defines reusable shader code fragments that, if loaded in the runtime, can be accessed anywhere in any shader using the `nsl` prefix. For example, the following functions are access like this
+A library defines reusable shader code fragments. At the moment, these need to be written API specific. 
 
-`nsl.math.pulse( 0.4, 0.6, x ) ; // where x is the input, see shader example above`
-
-The library looks like the following where the functions are defined API specific.
+A library looks like the following where the functions are defined API specific.
 ```glsl
 library math
 {
+    float pi = 3.141592 ;
+
     shader glsl
     {
         float pulse( float a, float b, float x ) 
@@ -113,6 +113,8 @@ If the function name and signature of the API specific functions are identical, 
 ```glsl
 library math
 {
+    float pi = 3.141592 ;
+
     shader glsl hlsl
     {
         float pulse( float a, float b, float x ) 
@@ -122,3 +124,7 @@ library math
     }
 }
 ```
+
+If loaded in the runtime, the function and variable can be accessed anywhere in any shader using the `nsl` prefix. For example, the following functions are access like this
+
+`nsl.math.pulse( 0.4, 0.6, x * nsl.math.pi ) ; // where x is the input, see shader example above`
