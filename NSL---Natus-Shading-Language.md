@@ -1,3 +1,5 @@
+(This is already obsolete!)
+
 If multiple platforms and graphics APIs are involved, some instance need to build bridges between those components. The natus shading language will do exactly that. It transforms nsl code to shader code understandable by the target API.
 
 At the moment, nsl is a replacement engine. This means that you still need to write small pieces of specific graphics API shaders which are taken and be replaced during code generation. But the amount API specific code needed to be written is very small and all in all, shader code is very dense and reduced to core code. The language is already steering towards a standalone language. But right now, little API specific code snippets need to be written.
