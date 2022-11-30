@@ -1,3 +1,9 @@
+## Shader Objects
+Shader objects carry shader sets and vertex in-/output attribute bindings. Shader sets are used to store platform shaders. Vertex input attributes allow to bind vertex input variables/attributes to vertex buffer layout defined attributes carried by geometry objects.
+
+## Geometry Objects
+Geometry objects allow to present geometric data to the rendering pipeline by providing a vertex buffer and optionally an index buffer.
+
 ## Array Objects / Data Buffer
 Array objects allows to allocate and present random vec4 data to a shader. Most often array objects are used in techniques like *vertex pulling* for pulling vertex data out of a buffer while rendering any geometry. Array objects are very versatile and allow for big time flexibility which takes away the hassle to bind everything as vertex input data (vertex attributes) if even possible.
 
@@ -27,3 +33,10 @@ Further more:
 - Bind streamout object as vertex buffer
 - Bind streamout object as data buffer
 - Platform Internals
+
+## State Objects
+State objects allow to change the render pipeline rendering states like viewport, blending, color and depth settings and more.
+At the moment, state objects need to be explicitly created by the user. This may be inconvenient in the usage, so this might change in the future, where state sets may be passed directly while rendering.
+
+## Render Objects
+A Render object connects data to be rendered. This objects hold geometry to shader links. 
