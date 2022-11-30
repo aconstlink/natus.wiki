@@ -2,7 +2,11 @@
 Shader objects carry shader sets and vertex in-/output attribute bindings. Shader sets are used to store platform shaders. Vertex input attributes allow to bind vertex input variables/attributes to vertex buffer layout defined attributes carried by geometry objects.
 
 ## Geometry Objects
-Geometry objects allow to present geometric data to the rendering pipeline by providing a vertex buffer and optionally an index buffer.
+Geometry objects allow to present geometric data to the rendering pipeline by providing a vertex buffer and optionally an index buffer. Furthermore does it connect the pair of vertex/index buffers with a primitive type. 
+
+**Vertex buffers** store the raw geometry data (the vertices) along with a vertex layout which specifies the stored data a bit more. The layout is also used to connect the shader inputs to the vertexs' data, i.e. position, color, texcoord, ... .
+
+**Index buffers** store indices which describe how the data in the vertex buffer, the vertices, connect each other. 
 
 ## Array Objects / Data Buffer
 Array objects allows to allocate and present random vec4 data to a shader. Most often array objects are used in techniques like *vertex pulling* for pulling vertex data out of a buffer while rendering any geometry. Array objects are very versatile and allow for big time flexibility which takes away the hassle to bind everything as vertex input data (vertex attributes) if even possible.
