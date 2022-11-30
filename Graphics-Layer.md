@@ -1,3 +1,5 @@
+Natus performs rendering in parallel. This means, when starting a new window in the application layer, a new thread is spawned which carries and executes all platform graphics api rendering calls. Shared objects, described below, exchange data between the threads and need to be accessed only while on frame sync in the app class.
+
 ## Shader Objects
 Shader objects carry shader sets and vertex in-/output attribute bindings. Shader sets are used to store platform shaders. Vertex input attributes allow to bind vertex input variables/attributes to vertex buffer layout defined attributes carried by geometry objects.
 
